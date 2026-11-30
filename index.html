@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fuel to Function by Ana Yepez | Nutrición y entrenamiento en Cancún y online</title>
-<meta name="description" content="Nutrición y entrenamiento en Cancún y online con Ana Yepez, Lic. en Nutrición y entrenadora ISSA. Valoración InBody, consulta, plan de entrenamiento, programa integral y retos de 30, 65 y 120 días.">
+<meta name="description" content="Nutrición y entrenamiento en Cancún y online con Ana Yepez, Lic. en Nutrición y entrenadora ISSA. Valoración InBody, consulta, plan de entrenamiento y programa integral.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://fueltofunction.mx/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="Fuel to Function by Ana Yepez">
 <meta property="og:title" content="Fuel to Function by Ana Yepez | Nutrición y entrenamiento en Cancún y online">
-<meta property="og:description" content="Nutrición y entrenamiento en Cancún y online con Ana Yepez, Lic. en Nutrición y entrenadora ISSA. Valoración InBody, consulta, plan de entrenamiento, programa integral y retos de 30, 65 y 120 días.">
+<meta property="og:description" content="Nutrición y entrenamiento en Cancún y online con Ana Yepez, Lic. en Nutrición y entrenadora ISSA. Valoración InBody, consulta, plan de entrenamiento y programa integral.">
 <meta property="og:url" content="https://fueltofunction.mx/">
 <meta property="og:image" content="https://fueltofunction.mx/img/ana-accion.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -191,6 +191,9 @@ nav.links a[aria-current="page"]{background:var(--ink);color:var(--paper)}
 .box .info .go span:last-child{font-size:18px}
 @media (max-width:1100px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.shelf{grid-template-columns:1fr}}
+/* con los retos ocultos quedan 3 cajas */
+.sin-retos .shelf{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:640px){.sin-retos .shelf{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.box{transition:none}}
 
 /* ---------- page header ---------- */
@@ -667,7 +670,7 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
    "@id": "https://fueltofunction.mx/",
    "url": "https://fueltofunction.mx/",
    "name": "Fuel to Function by Ana Yepez | Nutrición y entrenamiento en Cancún y online",
-   "description": "Nutrición y entrenamiento en Cancún y online con Ana Yepez, Lic. en Nutrición y entrenadora ISSA. Valoración InBody, consulta, plan de entrenamiento, programa integral y retos de 30, 65 y 120 días.",
+   "description": "Nutrición y entrenamiento en Cancún y online con Ana Yepez, Lic. en Nutrición y entrenadora ISSA. Valoración InBody, consulta, plan de entrenamiento y programa integral.",
    "inLanguage": "es-MX",
    "isPartOf": {
     "@id": "https://fueltofunction.mx/#sitio"
@@ -685,7 +688,7 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
   <div class="w">
     <a class="brand" href="#inicio" aria-label="Fuel to Function by Ana Yepez, inicio"><span class="oct" aria-hidden="true"><span>FtF</span></span><span class="nm"><b>Fuel to Function</b><i>by Ana Yepez</i></span></a>
     <nav class="links" aria-label="Principal">
-      <a href="#servicios">Servicios</a><a href="#ebooks">Ebooks</a><a href="#retos">Retos</a><a href="#planes">Planes</a><a href="#tienda">Tienda</a><a href="#ana">Sobre Ana</a>
+      <a href="#servicios">Servicios</a><a href="#ebooks">Ebooks</a><a href="#retos" data-retos hidden>Retos</a><a href="#planes">Planes</a><a href="#tienda">Tienda</a><a href="#ana">Sobre Ana</a>
     </nav>
     <div class="hdr-actions">
       <button class="pill menu-btn" id="openMenu" type="button" aria-controls="mnav" aria-expanded="false">Menú</button>
@@ -704,7 +707,7 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
     <li><a href="#inicio">Inicio <span>→</span></a></li>
     <li><a href="#servicios">Servicios <span>→</span></a></li>
     <li><a href="#ebooks">Ebooks <span>→</span></a></li>
-    <li><a href="#retos">Retos <span>→</span></a></li>
+    <li data-retos hidden><a href="#retos">Retos <span>→</span></a></li>
     <li><a href="#planes">Planes <span>→</span></a></li>
     <li><a href="#tienda">Tienda <span>→</span></a></li>
     <li><a href="#ana">Sobre Ana <span>→</span></a></li>
@@ -760,7 +763,7 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
 
   <section class="w sec" aria-labelledby="explora">
     <div class="sh"><h2 class="xcnd" id="explora">Elige tu presentación</h2><p>Trabaja uno a uno con Ana o aprende a tu ritmo. Toca una caja para entrar.</p></div>
-    <div class="shelf">
+    <div class="shelf" data-shelf>
       <a class="box c-serv" href="#servicios">
         <div class="face"><img class="fill" src="img/ana-consulta.jpg" alt="Ana Yepez en consulta nutricional midiendo la composición corporal de una paciente" width="1067" height="1600" loading="lazy" style="object-position:62% 35%"></div>
         <div class="info"><span class="n">Servicios</span><span class="bar"></span><span class="d">Valoración InBody, consulta, entrenamiento y programa integral.</span><span class="go"><span>Ver servicios y precios</span><span aria-hidden="true">→</span></span></div>
@@ -769,7 +772,7 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
         <div class="face cover-face"><span class="ba">Fuel to Function · Ebook</span><span class="bt">Comida que funciona</span><span class="ba">Guía + recetas</span><span class="oct" aria-hidden="true"><span><small>Muy</small>pronto</span></span></div>
         <div class="info"><span class="n">Ebooks</span><span class="bar"></span><span class="d">Guías y recetas para comer mejor en casa.</span><span class="go"><span>Ver ebooks</span><span aria-hidden="true">→</span></span></div>
       </a>
-      <a class="box c-reto" href="#retos">
+      <a class="box c-reto" href="#retos" data-retos hidden>
         <div class="face"><img class="fill" src="img/ana-sentadilla.jpg" alt="Ana Yepez haciendo sentadilla con banda de resistencia" width="1066" height="1600" loading="lazy" style="object-position:center 42%"></div>
         <div class="info"><span class="n">Retos</span><span class="bar"></span><span class="d">Programas con inicio y fin para ganar fuerza y hábitos.</span><span class="go"><span>Ver retos</span><span aria-hidden="true">→</span></span></div>
       </a>
@@ -1256,7 +1259,7 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
   <header class="ph-head">
     <div class="w">
       <h1 class="xcnd">Tienda</h1>
-      <div class="meta"><span class="lbl">Inicio / Tienda</span><p>Ebooks, retos y planes para aprender a tu ritmo. Pagas y te llega el archivo al correo.</p></div>
+      <div class="meta"><span class="lbl">Inicio / Tienda</span><p>Ebooks y planes para aprender a tu ritmo. Pagas y te llega el archivo al correo.</p></div>
     </div>
   </header>
   <section class="w sec">
@@ -1337,7 +1340,7 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
   <div class="w">
     <div class="barcode"><canvas id="bc" width="400" height="128" aria-hidden="true"></canvas><span>@NUT.ANAYEPEZ</span></div>
     <div class="mid">
-      <div><b>Explora</b><a href="#servicios">Servicios</a> · <a href="#ebooks">Ebooks</a> · <a href="#retos">Retos</a> · <a href="#planes">Planes</a> · <a href="#tienda">Tienda</a></div>
+      <div><b>Explora</b><a href="#servicios">Servicios</a> · <a href="#ebooks">Ebooks</a><span data-retos hidden> · <a href="#retos">Retos</a></span> · <a href="#planes">Planes</a> · <a href="#tienda">Tienda</a></div>
       <div><b>Contacto</b><a href="https://instagram.com/nut.anayepez" target="_blank" rel="noopener">@nut.anayepez</a> · <a href="https://wa.me/529982225771?text=Hola%20Ana%2C%20quiero%20agendar%20una%20consulta." target="_blank" rel="noopener">WhatsApp <span data-wa-texto>998 222 5771</span></a></div>
       <div><b>Hecho en</b>Cancún, Quintana Roo</div>
       <div><b>© 2026</b>Fuel to Function by Ana Yepez</div>
@@ -1364,7 +1367,12 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
     {id:2,type:"reto",title:"Reto 30 · Comida Real & Bases",spec:"30 días · 12 hábitos · 2 bases",price:null},
     {id:3,type:"reto",title:"Reto 65 · Fuerza funcional",spec:"65 días · entrenamiento · 3 a 5 sesiones por semana",price:null},
     {id:4,type:"reto",title:"Reto 120 · Fuel to Function",spec:"120 días · nutrición + entrenamiento · seguimiento con Ana",price:null}];
-  var VIEWS=["inicio","servicios","ebooks","retos","planes","tienda","ana","agenda"];
+  // Retos ocultos por ahora: cambia a true (y quita los "hidden" de [data-retos]) para volver a mostrarlos.
+  var RETOS_VISIBLES=false;
+  var sinRetos=function(l){return RETOS_VISIBLES?l:l.filter(function(p){return p.type!=="reto"})};
+  products=sinRetos(products);
+  if(!RETOS_VISIBLES)document.documentElement.classList.add("sin-retos");
+  var VIEWS=["inicio","servicios","ebooks","retos","planes","tienda","ana","agenda"].filter(function(v){return RETOS_VISIBLES||v!=="retos"});
   var TITLES={"inicio": "Fuel to Function by Ana Yepez | Nutrición y entrenamiento en Cancún y online", "servicios": "Servicios y precios | Fuel to Function by Ana Yepez", "ebooks": "Ebooks | Fuel to Function by Ana Yepez", "retos": "Retos de 30, 65 y 120 días | Fuel to Function by Ana Yepez", "planes": "Planes nutricionales | Fuel to Function by Ana Yepez", "tienda": "Tienda | Fuel to Function by Ana Yepez", "ana": "Sobre Ana Yepez | Fuel to Function", "agenda": "Agenda tu consulta | Fuel to Function by Ana Yepez"};
   var TYPE_VIEW={ebook:"ebooks",reto:"tienda",plan:"planes"};
   var filter="all",cart=[],nextId=100;
@@ -1386,7 +1394,7 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
   }
   function listFor(k){return k==="all"?products.filter(function(p){return filter==="all"||p.type===filter}):products.filter(function(p){return p.type===k})}
   function renderFilters(){
-    var o=[["all","Todo"],["ebook","Ebooks"],["reto","Retos"],["plan","Planes"]];
+    var o=[["all","Todo"],["ebook","Ebooks"],["reto","Retos"],["plan","Planes"]].filter(function(x){return RETOS_VISIBLES||x[0]!=="reto"});
     $("filters").innerHTML=o.map(function(x){var n=x[0]==="all"?products.length:products.filter(function(p){return p.type===x[0]}).length;
       return '<button type="button" class="chip" data-f="'+x[0]+'" aria-pressed="'+(filter===x[0])+'">'+x[1]+'<span class="c">'+n+'</span></button>'}).join("");
   }
@@ -1405,7 +1413,7 @@ aside.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);backgro
   // Contenido que el panel de Ana guarda en Firestore (lo aplica js/sitio-datos.js; sin él queda lo de arriba)
   var WA="529982225771";
   window.FTF={
-    setProducts:function(list){products=list;cart=cart.filter(function(id){return list.some(function(p){return String(p.id)===id})});if(!list.some(function(p){return filter===p.type}))filter="all";all()},
+    setProducts:function(list){list=sinRetos(list);products=list;cart=cart.filter(function(id){return list.some(function(p){return String(p.id)===id})});if(!list.some(function(p){return filter===p.type}))filter="all";all()},
     getProducts:function(){return products.slice()},
     setWhatsapp:function(n){WA="52"+n;renderGrids()}
   };
